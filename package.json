@@ -1,0 +1,35 @@
+{
+  "name": "youtube-transcript-ai",
+  "version": "1.0.0",
+  "description": "YouTube transcript MCP server for Claude Desktop, Cursor, Windsurf, Cline and any MCP client: transcripts, search inside videos, channel tracking and research. Hosted by youtube-transcript.ai.",
+  "type": "module",
+  "bin": {
+    "youtube-transcript-ai": "bin/youtube-transcript-ai.mjs"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "youtube",
+    "youtube-transcript",
+    "transcript",
+    "captions",
+    "subtitles",
+    "claude",
+    "cursor"
+  ],
+  "homepage": "https://youtube-transcript.ai/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zxl777/youtube-transcript-mcp.git"
+  },
+  "bugs": "https://github.com/zxl777/youtube-transcript-mcp/issues",
+  "license": "MIT",
+  "author": "youtube-transcript.ai"
+}

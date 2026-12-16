@@ -1,0 +1,16 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "youtube-transcript",
+  "description": "The youtube-transcript.ai plugin for Claude Code: YouTube transcripts, search and research.",
+  "owner": {
+    "name": "youtube-transcript.ai",
+    "url": "https://youtube-transcript.ai"
+  },
+  "plugins": [
+    {
+      "name": "youtube-transcript",
+      "source": "./",
+      "description": "YouTube transcripts, search and research inside Claude Code: summarise videos, find quotes with timestamps, research a topic across many videos, track channels."
+    }
+  ]
+}
