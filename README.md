@@ -12,6 +12,8 @@ https://youtube-transcript.ai/mcp/oauth
 - **16 tools, not just one.** Read a single chapter of a 3-hour podcast, search 5 videos for the same keywords in one call, or see which channels talk about a topic the most.
 - **Built for agents.** Every result carries timestamp links, long transcripts come in parts, and cheap tools (search inside a video) save reading whole transcripts.
 
+No AI client? Paste a link at [youtube-transcript.ai](https://youtube-transcript.ai) and get the transcript in your browser.
+
 [Use cases](use-cases/) · [Claude Code plugin](#claude-code-plugin) · [Tools](#tools) · [Pricing](#pricing)
 
 ---
