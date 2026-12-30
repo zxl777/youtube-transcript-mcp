@@ -1,7 +1,7 @@
 {
   "name": "youtube-transcript",
-  "description": "YouTube transcripts, search and research inside Claude Code. Connects the youtube-transcript.ai MCP server (Google sign-in, free tier) and adds /yt-summarize, /yt-quotes, /yt-research, /yt-channel, /yt-watchlist and /yt-trend.",
-  "version": "1.0.0",
+  "description": "YouTube transcripts, search and research inside Claude Code. Connects the youtube-transcript.ai MCP server (Google sign-in, free tier) and adds /yt-summarize, /yt-quotes, /yt-research, /yt-channel, /yt-watchlist and /yt-trend, plus the youtube-deep-research skill.",
+  "version": "1.1.0",
   "author": {
     "name": "youtube-transcript.ai",
     "url": "https://youtube-transcript.ai"
