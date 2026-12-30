@@ -41,7 +41,7 @@ MCP Server URL `https://youtube-transcript.ai/mcp/oauth`, then sign in with Goog
 claude mcp add --transport http --scope user youtube-transcript https://youtube-transcript.ai/mcp/oauth
 ```
 
-Then run `claude mcp login youtube-transcript` (or open `/mcp`) and sign in. Or install the [plugin](#claude-code-plugin), which adds the server and six commands.
+Then run `claude mcp login youtube-transcript` (or open `/mcp`) and sign in. Or install the [plugin](#claude-code-plugin), which adds the server, six commands and a research skill.
 
 ### Cursor
 
@@ -140,6 +140,12 @@ It connects the server (sign in with Google on first use) and adds:
 | `/yt-channel <@handle>` | What a channel publishes, what gets views, how its top videos open |
 | `/yt-watchlist [@handles]` | What's new from the channels you follow (or from a `.yt-watchlist` file), with short summaries |
 | `/yt-trend <phrase>` | Mentions per week, the channels that cover it most, and what people said |
+
+### The youtube-deep-research skill
+
+The plugin also includes a [skill](skills/youtube-deep-research/SKILL.md) for questions like "Do people who have owned a robot mower for a year still recommend it?". Claude can start it by itself when you ask what people on YouTube say. It reads several videos to the end, checks the comments, and writes a report with a link to the moment behind each point. A quick run uses at most 9 requests, so it fits in the free plan.
+
+To use it in the Claude app, [connect the server](#claude-web-desktop-mobile), download the [skill as a ZIP](https://youtube-transcript.ai/skills/youtube-deep-research.zip), then open [claude.ai/plugins](https://claude.ai/plugins) and choose **Add** → **Upload plugin**. There is a [sample report and guide](https://youtube-transcript.ai/blog/claude-youtube-skill).
 
 ---
 
